@@ -59,14 +59,20 @@ crossword - but only the (restricted) editors you set up in step 2 will be able
 to save anything. If you want to keep the design more private, publish only for
 the roles the editors belong to - or even only for yourself as Adminsitrator.
 
-## Step 4: Set up one or more solving areas ##
+## Step 4: Design crosswords ##
+
+Go to your design area and be creative! By the way, it doesn't matter whether
+you are logged in or not. If you are not logged in and try to save your
+work, the popup form will ask you for your username and password. This will not
+log you in.
+
+## Step 5: Set up one or more solving areas ##
 
 Again, crossword solving can be integrated with any page or post you choose. Add
-the appropriate shortcode as described [here](Shortcodes#shortcode-usage-for-game-areas-in-which-crosswords-can-be-solved). You can
-combine all crosswords that belong to a project in one place, or publish
-individual riddles per post.
+the appropriate shortcode as described [here](Shortcodes#shortcode-usage-for-game-areas-in-which-crosswords-can-be-solved). You can combine all crosswords that belong to a project in one place,
+or publish individual riddles per post.
 
-## Step 5: Review existing riddles ##
+## Step 6: Review existing riddles ##
 
 Any assigned editor of a project may go to Settings -> Crosswordsearch and choose
 the *Reviews* tab. There he/she may select a riddle in one of his/her projects and,
