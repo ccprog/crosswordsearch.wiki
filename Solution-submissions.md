@@ -1,4 +1,4 @@
-Submission works only if you set up the crosswordsearch [shortcode](Shorcodes#shortcode-usage-for-game-areas-in-which-crosswords-can-be-solved) with attributes `timer=xxx
+Submission works only if you set up the crosswordsearch [shortcode](Shortcodes#shortcode-usage-for-game-areas-in-which-crosswords-can-be-solved) with attributes `timer=xxx
 submitting=1`. (Choose your own timer setting.) Users are then given the oportunity
 to submit their solutions. But these submissions will appear nowhere if you don't
 have a plugin to process them.
