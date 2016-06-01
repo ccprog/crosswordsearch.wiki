@@ -51,7 +51,8 @@ review submitted designs. They may choose to publish or delete them.
 ## Step 3: Set up a design area ##
 
 Crossword design for a project can be done on any page or post you choose. Add
-the appropriate shortcode as described [here](Shortcodes#shortcode-usage-for-game-areas-that-build-new-crosswords).
+the appropriate shortcode as described [here](Shortcodes#shortcode-usage-for-game-areas-that-build-new-crosswords)
+to the post on its own line.
 
 Your workflow might have a bearing on the way you publish the post. If you use
 a public post, anyone visiting your site may try his/her hand at desinging a
@@ -69,8 +70,8 @@ log you in.
 ## Step 5: Set up one or more solving areas ##
 
 Again, crossword solving can be integrated with any page or post you choose. Add
-the appropriate shortcode as described [here](Shortcodes#shortcode-usage-for-game-areas-in-which-crosswords-can-be-solved). You can combine all crosswords that belong to a project in one place,
-or publish individual riddles per post.
+the appropriate shortcode as described [here](Shortcodes#shortcode-usage-for-game-areas-in-which-crosswords-can-be-solved) to the post on its own line. You can combine all crosswords that belong
+to a project in one place, or publish individual riddles per post.
 
 ## Step 6: Review existing riddles ##
 
