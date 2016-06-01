@@ -1,3 +1,7 @@
+For all the following cases, choose the part starting and ending with the square brackets
+and copy into a page or post where you want the game area to appear. Exchange the project
+and riddle names for the ones you defined.
+
 ## Shortcode usage for game areas that build new crosswords ##
 
 Choose one of these variants to add a game area for developing new and editing existing
