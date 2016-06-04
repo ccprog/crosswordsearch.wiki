@@ -8,7 +8,7 @@ Instructions for the configuration and usage of Crosswordsearch are provided
 on the pages listed here. Start with these
 [step-by-step instructions](Usage-instructions).
 
-IF you need further help, something doesn't work or you have found an error,
+If you need further help, something doesn't work or you have found an error,
 feel free to contact me on the
 [support forum](http://wordpress.org/support/plugin/crosswordsearch).
 
