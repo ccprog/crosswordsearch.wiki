@@ -1,6 +1,3 @@
-Before you start designing crosswords, you have to get through some preparatory
-steps.
-
 ## Step 1: Set up projects ##
 
 As Administatior, go to Settings -> Crosswordsearch and choose the *Assign 
@@ -17,36 +14,31 @@ you can choose every possible difficulty level for each crossword you design.
 
 ## Step 2: Assign editors ##
 
-How you set up editors depends on the workflow you aim for when designing new riddles.
+How you set up editors depends on the workflow you aim for when designing new riddles:
 
-### Only you design new riddles ###
++ **Design new riddles yourself**  
+  In the same tab, assign yourself as a *full project editor*.
 
-In the same tab, assign yourself as a *full project editor*.
++ **Or let trusted site users develop riddles**  
+  In the same tab, assign users as *full project editors*. Editors may design a 
+  new riddle, work on the modification of each existing riddle in the project and
+  save their work without your interference. Additionally, they can review all
+  crosswords and delete them.  
+  If you miss a user in the list of potential editors, you might need to review
+  the rights assigned to user roles. Choose the *Options* tab and look at the [table
+  of editing rights](Options#editing-rights). Only users that belong to roles with
+  **full** editing rights will be listed.
 
-### Let trusted site users develop riddles ###
-
-In the same tab, assign users as *full project editors*. Editors may design a 
-new riddle, work on the modification of each existing riddle in the project and
-save their work without your interference. Additionally, they can review all
-crosswords and delete them.
-
-If you miss a user in the list of potential editors, you might need to review
-the rights assigned to user roles. Choose the *Options* tab and look at the [table
-of editing rights](Options#editing-rights). Only users that belong to roles with
-**full** editing rights will be listed.
-
-### Invite development and moderate ###
-
-Which users might be able to design and submit crosswords depends on rights
-assignment. Choose the *Options* tab and look at the [table of editing
-rights](Options#editing-rights). All users that belong to the roles with
-**restricted** editing rights is authorized to send in their designs, there is no
-per-user permission.. If you are not happy with the coupling to standard Wordpress
-roles, you should consider introducing custom roles. There are plugins that deal
-with adding new roles and managing their capabilities.
-
-All *full project editors* you assign to a project can act as moderators and
-review submitted designs. They may choose to publish or delete them.
++ **Or invite development and moderate**  
+  Which users might be able to design and submit crosswords depends on rights
+  assignment. Choose the *Options* tab and look at the [table of editing
+  rights](Options#editing-rights). All users that belong to the roles with
+  **restricted** editing rights are authorized to send in their designs, there is no
+  per-user permission.. If you are not happy with the coupling to standard Wordpress
+  roles, you should consider introducing custom roles. There are plugins that deal
+  with adding new roles and managing their capabilities.  
+  All *full project editors* you assign to a project can act as moderators and
+  review submitted designs. They may choose to publish or delete them.
 
 ## Step 3: Set up a design area ##
 
@@ -79,9 +71,9 @@ Any assigned editor of a project may go to Settings -> Crosswordsearch and choos
 the *Reviews* tab. There he/she may select a riddle in one of his/her projects and,
 after checking the "Preview" box, see the design. You may choose to delete a riddle
 here, or if you used the submission/review workflow, you can approve or delete
-the new submissions shown in the right hand list. As long as they are listed there,
-these riddles remain invisible to site visitors. Only riddles moved to thelist in the
-middle are applicable for inclusion in a solving area.
+the new submissions shown in the right hand list. As long as they are listed on the
+right, these riddles remain invisible to site visitors. Only riddles moved to the
+list in the middle are applicable for inclusion in a solving area.
 
 ## Optional: Tweak your site ##
 
