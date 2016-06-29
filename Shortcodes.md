@@ -1,6 +1,8 @@
-For all the following cases, choose the part starting and ending with the square brackets
-and copy into a page or post where you want the game area to appear. Exchange the project
-and riddle names for the ones you defined.
+While creating or editing a page or post, you will find a button *Create Crosswordsearch
+shortcode* above the editor. Pressing it will open a wizzard that helps you with
+creating the shortcode and then inserts it into the editor. You can also edit the shortcode
+by hand if you follow the pattern described below. Exchange the project and riddle names
+for the ones you defined.
 
 ## Shortcode usage for game areas that build new crosswords ##
 
