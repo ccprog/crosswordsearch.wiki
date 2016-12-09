@@ -10,7 +10,7 @@ If you want to use one of the predefined plugins to process the submissons,
   *Solution submissions*,
 * follow these configuration instructions:
 
-## BadgeOS ##
+## [BadgeOS](https://wordpress.org/plugins/badgeos/) ##
 
 You will find a menu entry *BadgeOS -> CRW Riddles*. To define an achievement, add a new
 entry. In the editor, enter a crosswordsearch shortcode. Under *Earned by*, choose
@@ -21,7 +21,7 @@ entry. In the editor, enter a crosswordsearch shortcode. Under *Earned by*, choo
     acceptance or rejection by an admin.
   * *Review Method: rule-based* will accept the result based on the rules listed below.
 
-## Custom Logging Service ##
+## [Custom Logging Service](https://wordpress.org/plugins/custom-logging-service/) ##
 
 Go to the *Settings -> Custom Logging Service* page and set *Default minimum severity
 filter on the log page* to "none". User submissions will then be logged.
@@ -29,7 +29,7 @@ filter on the log page* to "none". User submissions will then be logged.
 You will find the log entries under *Dashboard -> Application logs*. To view only
 Crosswordsearch log entries, choose category *Crosswordsearch submissions* in the lower table.
 
-## Simple History ##
+## [Simple History](https://wordpress.org/plugins/simple-history/) ##
 
 You will find the log entries under *Dashboard -> Simple History*. To view only
 Crosswordsearch log entries, click on *More options* and on the *All messages* field. You
