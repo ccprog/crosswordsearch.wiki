@@ -88,3 +88,14 @@ plugin publishes on result submissions. In order of execution:
      )
    ```
 
+In addition, a standard log message can be formatted by calling
+
+**Function** `string crw_log_text ( $submission )`  
+Parameter:
++  `array $submission` Submission details in the format cited above
+
+Returns: a localized string
+> Solution submitted for crossword %1$s in project %2$s:  
+> %1$s of %2$s words were found in %3$s seconds. **(or)**  
+> All %1$s words were found in %2$s seconds.
+
