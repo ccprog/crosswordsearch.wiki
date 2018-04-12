@@ -33,6 +33,11 @@ a review](http://wordpress.org/support/view/plugin-reviews/crosswordsearch).
    crosswords*, choose your crossword, decide whether you would like to display
    a timer and press *Insert Shortcode*.
 
+> **Make absolutely sure the posts containing the shortcode are not cached. Otherwise
+> they will stop working after 24 hours.**  
+> For the most popular cacheing plugins available for WordPress, this will be taken care of
+> automatically, but there are too many solutions available to cover them all.
+
 There is a lot more that can be done with crosswords: different design workflows,
 crossword design by users, custom editing rights, solution submissions and more.
 Look at the [step-by-step instructions](Usage-instructions) to find out.
