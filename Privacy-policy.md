@@ -12,9 +12,14 @@ solution. Then, personally identifiable information transmitted are:
    the Support page.
 2. **User IDs**
    The WordPress software identifies the user identity by means of a unique ID that is
-   tied to the user name they employ when logging in. This ID is saved to the database
-   together with the project/name ids of the submitted crossword, time used for solving,
-   number of words found and total number of words in the crossword.
+   tied to the user name they employ when logging in. This ID is compiled
+   with the project/name ids of the submitted crossword, time used for solving,
+   number of words found and total number of words in the crossword.  
+   These informations are then handed off to other plugins that are configured to
+   receive and process them. Refer to the privacy policy of the plugin(s) activated
+   under **Solution submissions** on the Crosswordsearch Options page to find out
+   how they handle data received,  and whether they store them or hand them on to
+   third parties.
 
 Administristative actions (everything done from the Settings page) are not
 logged.
